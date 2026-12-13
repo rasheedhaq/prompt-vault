@@ -20,7 +20,7 @@ Use this short meta-prompt in **any** chat session (Antigravity, Codex, or Claud
 Package the prompt from this session into my prompts git repo (`<PATH_TO_PROMPTS_REPO>`):
 1. Refine the prompt using what worked and any edge cases/lessons we discovered.
 2. Strip ALL personal info (names, emails, passwords, tokens, SSIDs, MACs, private IPs, serials, local machine paths) and replace specifics with `<PLACEHOLDERS>`.
-3. Place it under the best-fitting category and subcategory (keeping the 5-base-category structure), using `TEMPLATE.md`, and update `README.md` + the category `README.md` index.
+3. Place it under the best-fitting category and subcategory (keeping the 6-category structure: `01-system-and-network` through `06-life-skills`), using `TEMPLATE.md`, and update `README.md` + the category `README.md` index.
 4. Show me a privacy check confirming zero secrets/PII, then commit and push to Git (or give the exact push command if remote auth is needed).
 ```
 

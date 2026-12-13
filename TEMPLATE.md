@@ -1,6 +1,6 @@
 ---
 title: "<Short Descriptive Title>"
-category: "<01-system-and-network | 02-coding-and-architecture | 03-automation-and-workflows | 04-research-and-learning | 05-security-and-safety>"
+category: "<01-system-and-network | 02-coding-and-architecture | 03-automation-and-workflows | 04-research-and-learning | 05-security-and-safety | 06-life-skills>"
 subcategory: "<subcategory-name>"
 tags: [tag1, tag2, tag3]
 compatible_with: [Antigravity, Codex, Claude Code]

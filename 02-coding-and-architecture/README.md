@@ -8,4 +8,9 @@ Prompts for root-cause debugging, code reviews, refactoring, and practical syste
 - `system-design-and-planning/` — Trade-off tables, implementation plans, and API/schema design.
 
 ## Prompts in This Category
-*(Add new prompts here using [`TEMPLATE.md`](../TEMPLATE.md).)*
+
+| Prompt | Subcategory | Tags | Summary |
+| :--- | :--- | :--- | :--- |
+| [**Root-Cause Bug Hunter**](./debugging-and-root-cause/root-cause-bug-hunter.md) | `debugging-and-root-cause` | `debugging`, `root-cause`, `reproduction`, `testing` | Reproduce first, trace call paths, fix root causes, and verify with a regression test. |
+| [**Senior Code & Diff Review**](./code-review-and-refactoring/senior-pr-and-diff-review.md) | `code-review-and-refactoring` | `code-review`, `pr-review`, `refactoring`, `quality` | Severity-ranked review for bugs, security edge cases, complexity, and missing tests. |
+| [**Practical Architecture & Implementation Spec**](./system-design-and-planning/practical-architecture-and-spec.md) | `system-design-and-planning` | `architecture`, `system-design`, `planning`, `trade-offs` | Turn an idea into a right-sized spec with non-goals, failure modes, and milestones. |
