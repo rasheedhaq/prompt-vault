@@ -47,6 +47,7 @@ Every prompt in this repository is:
 | [**High-Stakes Email, Feedback & Negotiation Drafter**](./06-life-skills/communication-and-writing/high-stakes-message-and-negotiation.md) | `06-life-skills` / `communication-and-writing` | `communication`, `negotiation`, `writing`, `life-skills` | Antigravity, Codex, Claude Code | Draft clear, calm, effective messages with 3 tone options and zero fluff. |
 | [**Sustainable Habit & Weekly Reset Planner**](./06-life-skills/personal-ops-and-habits/sustainable-habit-and-weekly-reset.md) | `06-life-skills` / `personal-ops-and-habits` | `habits`, `productivity`, `planning`, `life-skills` | Antigravity, Codex, Claude Code | Build realistic routines around energy levels and minimum viable daily reps. |
 | [**Subscription, Bill & Budget Leak Audit**](./06-life-skills/personal-ops-and-habits/subscription-and-budget-leak-audit.md) | `06-life-skills` / `personal-ops-and-habits` | `finance`, `budget`, `subscriptions`, `life-skills` | Antigravity, Codex, Claude Code | Spot silent recurring leaks and high-ROI cuts from an anonymized expense list. |
+| [**Office Work Inventory & Safe Summary (Microsoft 365 Copilot)**](./06-life-skills/personal-ops-and-habits/office-work-inventory-copilot.md) | `06-life-skills` / `personal-ops-and-habits` | `copilot`, `work-summary`, `inventory`, `resume`, `privacy`, `life-skills` | Microsoft 365 Copilot | Build a private, source-backed work inventory and a public-safe draft from records you select, with no publication. |
 
 ---
 
